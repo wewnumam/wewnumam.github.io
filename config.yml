@@ -95,6 +95,7 @@ outputs:
         - JSON
 
 params:
+  math: true
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Ahmad Adillaumam
   description: "Ahmad Adillaumam Blog's"
