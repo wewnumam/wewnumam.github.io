@@ -103,6 +103,11 @@ tags: ["Game", "Industry"]
 - ### Game Developer Surabaya
   - [![Instagram](https://img.shields.io/badge/follow-@gamedevsby-E4405F?logo=instagram&style=flat-square)](https://www.instagram.com/gamedevsby/)
 
+## Game Showcase
+- ### gaming.men
+  - A list of browser games made by Indonesians, playable right away. Free, with the maker's name shown. How to submit a game: [gaming.men/en/submit-game](https://gaming.men/en/submit-game).
+  - [![Website](https://img.shields.io/website?label=gaming.men&style=flat-square&url=https://gaming.men)](https://gaming.men)
+
 ## Media
 - ### The Lazy Monday
   - [![Instagram](https://img.shields.io/badge/follow-@thelazymonday-E4405F?logo=instagram&style=flat-square)](https://www.instagram.com/thelazymonday/)
