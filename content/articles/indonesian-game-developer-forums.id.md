@@ -103,6 +103,11 @@ tags: ["Game", "Industry"]
 - ### Game Developer Surabaya
   - [![Instagram](https://img.shields.io/badge/follow-@gamedevsby-E4405F?logo=instagram&style=flat-square)](https://www.instagram.com/gamedevsby/)
 
+## Tempat Memajang Game
+- ### gaming.men
+  - Daftar game browser buatan orang Indonesia yang bisa langsung dimainkan. Gratis, nama pembuatnya ditulis. Cara mengirim game ada di [gaming.men/kirim-game](https://gaming.men/kirim-game).
+  - [![Website](https://img.shields.io/website?label=gaming.men&style=flat-square&url=https://gaming.men)](https://gaming.men)
+
 ## Media
 - ### The Lazy Monday
   - [![Instagram](https://img.shields.io/badge/follow-@thelazymonday-E4405F?logo=instagram&style=flat-square)](https://www.instagram.com/thelazymonday/)
